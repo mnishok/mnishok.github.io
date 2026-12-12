@@ -2,11 +2,12 @@
 layout: default
 title: Nishok
 description: Data engineer, applied mathematician, and coffee addict.
+hide_header: true
 ---
 
-### I'm Nishok. I make data behave.
+<h2 class="home-title">I'm Nishok. <span>I make data behave.</span></h2>
 
-I'm a Senior Data Engineer at Optum (United Health Group), working across data engineering, automations, and the DevOps that keeps it all running. I build pipelines and warehouses with Python, SQL, PySpark, Airflow, and Snowflake; automate workflows; and ship cloud workloads with Docker, AWS, Terraform, and CI/CD.
+I'm a Senior Data Engineer, working across data engineering, automations, and the DevOps that keeps it all running. I build pipelines and warehouses with Python, SQL, PySpark, Airflow, and Snowflake; automate workflows; and ship cloud workloads with Docker, AWS, Terraform, and CI/CD.
 
 I have a master's in Applied Mathematics, which means I can explain a broken pipeline and quantify exactly how unimpressed I am.
 
@@ -15,8 +16,10 @@ Outside work, coffee is a critical dependency, SaNa is the soundtrack, and sleep
 ### Current status
 
 - **Working on:** Adopting orphaned Snowflake tables - they needed data models, not pity and untangling some AWS networking stuff.
+
 - **Reading:** Nothing logged lately. The reading list is keeping its own hours.
-- **Achievement unlocked:** Earned the Microsoft Fabric Data Engineer Associate certification in December 2026.
+
+- **Latest Unlock:** Earned the Microsoft Fabric Data Engineer Associate certification in December 2026.
 
 [More check-ins](/check-ins/) · [Resume](/assets/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/nishokm/)
 
