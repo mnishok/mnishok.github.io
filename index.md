@@ -1,14 +1,25 @@
 ---
 layout: default
-title: Hello
+title: Nishok
+description: Data engineer, applied mathematician, and coffee addict.
 ---
 
+### I'm Nishok. I make data behave.
 
-### So, who am I?
+I'm a Senior Data Engineer at Optum (United Health Group), working across data engineering, automations, and the DevOps that keeps it all running. I build pipelines and warehouses with Python, SQL, PySpark, Airflow, and Snowflake; automate workflows; and ship cloud workloads with Docker, AWS, Terraform, and CI/CD.
 
+I have a master's in Applied Mathematics, which means I can explain a broken pipeline and quantify exactly how unimpressed I am.
 
-I'm a *Software Engineer* primarily working on building web applications using Python-Django. 
+Outside work, coffee is a critical dependency, SaNa is the soundtrack, and sleep and I have a long-running love-hate relationship (mostly hate on weekday mornings).
 
-I hold a master's degree in applied math, which means I'm a master of problem-solving.
+### Current status
 
-I do write sometimes. Don't worry, you find it nowhere! 
+- **Working on:** Adopting orphaned Snowflake tables - they needed data models, not pity and untangling some AWS networking stuff.
+- **Reading:** Nothing logged lately. The reading list is keeping its own hours.
+- **Achievement unlocked:** Earned the Microsoft Fabric Data Engineer Associate certification in December 2026.
+
+[More check-ins](/check-ins/) · [Resume](/assets/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/nishokm/)
+
+### Say hello
+
+For job opportunities, or data pipelines in need of adult supervision, email me at [nishok@outlook.in](mailto:nishok@outlook.in).

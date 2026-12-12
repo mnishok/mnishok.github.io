@@ -1,10 +1,13 @@
 <h1 class="title">{{ site.title }}</h1>
 <nav>
     <a href="{{ site.url }}">Home</a> 
-    <a href="{{ site.url }}{{ site.Blog }}">Blog</a>
 
     {% for link in site.links %}
-        <a href="{{ site.url }}{{ link[1] }}">{{ link[0] }}</a>
+        {% assign link_url = link[1] %}
+        {% unless link_url contains '://' %}
+            {% assign link_url = site.url | append: link_url %}
+        {% endunless %}
+        <a href="{{ link_url }}">{{ link[0] }}</a>
     {% endfor %}
     
     {% for link in site.special_links %}
