@@ -15,14 +15,18 @@ Outside work, coffee is a critical dependency, SaNa is the soundtrack, and sleep
 
 ### Current status
 
-- **Working on:** Adopting orphaned Snowflake tables - they needed data models, not pity and untangling some AWS networking stuff.
+- **Working on:** Adopting orphaned Snowflake tables (they needed data models, not pity) and untangling some AWS networking stuff.
 
 - **Reading:** Nothing logged lately. The reading list is keeping its own hours.
 
 - **Latest Unlock:** Earned the Microsoft Fabric Data Engineer Associate certification in December 2026.
 
-[More check-ins](/check-ins/) · [Resume](/assets/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/nishokm/)
+<p class="explore-checkins">Explore my <a href="/check-ins/">check-ins<span class="explore-arrow" aria-hidden="true">↗</span></a></p>
 
-### Say hello
+### The paper trail
+
+Want the polished version? My [resume](/assets/resume.pdf) has the bullet points and metrics.
+
+My [LinkedIn](https://www.linkedin.com/in/nishokm/) has the professionally lit version of the same plot.
 
 For job opportunities, or data pipelines in need of adult supervision, email me at [nishok@outlook.in](mailto:nishok@outlook.in).
