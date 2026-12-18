@@ -17,11 +17,11 @@ Outside work, coffee is a critical dependency, SaNa is the soundtrack, and sleep
 
 - **Working on:** Adopting orphaned Snowflake tables (they needed data models, not pity) and untangling some AWS networking stuff.
 
-- **Reading:** Nothing logged lately. The reading list is keeping its own hours.
+- **Reading:** Currently working through Joe Reis's *Fundamentals of Data Engineering*. The reading list finally has some activity.
 
 - **Latest Unlock:** Earned the Microsoft Fabric Data Engineer Associate certification in December 2026.
 
-<p class="explore-checkins">Explore my <a href="/check-ins/">check-ins<span class="explore-arrow" aria-hidden="true">↗</span></a></p>
+<p class="explore-timeline">Explore my <a href="/timeline/">timeline<span class="explore-arrow" aria-hidden="true">↗</span></a></p>
 
 ### The paper trail
 

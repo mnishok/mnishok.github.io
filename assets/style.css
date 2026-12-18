@@ -71,17 +71,17 @@ a:hover {
     text-decoration: underline;
 }
 
-.explore-checkins {
+.explore-timeline {
     /* font-family: Georgia, serif; */
     font-size: 0.9em;
     margin-top: 0.40em;
 }
 
-.explore-checkins a {
+.explore-timeline a {
     text-decoration: none;
 }
 
-.explore-checkins a:hover {
+.explore-timeline a:hover {
     text-decoration: underline;
 }
 
