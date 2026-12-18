@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Nishok
-description: Data engineer, applied mathematician, and coffee addict.
+description: Data engineer by profession, curious by default.
 hide_header: true
 ---
 
